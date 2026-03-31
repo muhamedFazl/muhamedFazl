@@ -15,5 +15,5 @@ I am an engineering student specializing in the intersection of medical sciences
 * **Gamedev Guild Captain:** My work involve developing and guiding my team to a more collaborative indie gamedev team that excels in Game Production.
 
 ---
-📫 **Contact:** [md24b011@smail.iitm.ac.in] ```
+📫 **Contact:** [md24b011@smail.iitm.ac.in]
 ---
