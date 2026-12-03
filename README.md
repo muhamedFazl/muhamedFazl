@@ -1,6 +1,6 @@
 # Hi there, I'm Fazl 👋
 
-**Indie Game Developer | Software Engineer | Pre-Final year in B.S. Medical Sciences & Engineering @ IIT Madras**
+**Mechatronics & Clinical Robotics Developer | Indie Game Developer | Software Engineer | Pre-Final year in B.S. Medical Sciences & Engineering @ IIT Madras**
 
 I am an engineering student specializing in the intersection of medical sciences and mechatronics. With a background in structural logic and game development, I focus on designing, programming, and building physical robotic systems for clinical applications. And a hobbyist Game Developer.
 
